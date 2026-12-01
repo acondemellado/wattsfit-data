@@ -87,6 +87,26 @@
       }
     },
     "2027": {
+      "tour-de-france": {
+        "country": "FR",
+        "name": "Tour de France",
+        "id_prefix": "tdf",
+        "stages": [
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
       "giro-italy": {
         "country": "IT",
         "name": "Giro d'Italia",

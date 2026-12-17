@@ -315,6 +315,20 @@
       }
     },
     "2027": {
+      "paris-nice": {
+        "country": "FR",
+        "name": "Paris-Nice",
+        "stages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
       "tour-down-under": {
         "country": "AU",
         "name": "Tour Down Under",

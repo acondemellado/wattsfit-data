@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "Compilación automática (ver source_url en cada entrada). Atribución a organizadores y cyclingstage.com/ASO/sitios oficiales.",
-  "count": 248,
+  "count": 252,
   "routes": [
     {
       "id": "brabantse-pijl-2026",
@@ -2327,6 +2327,106 @@
         "max_lon": 2.34464
       },
       "points": 536
+    },
+    {
+      "id": "tdf-2028-stage-01",
+      "name": "Tour de France 2028 — Stage 1",
+      "type": "grand-tour",
+      "country": "FR",
+      "event": "Tour de France 2028",
+      "year": 2028,
+      "stage": 1,
+      "gpx_path": "routes/grand-tour/tdf-2028-stage-01.gpx",
+      "source_url": "https://cdn.cyclingstage.com/images/tour-de-france/2026/stage-1-route.gpx",
+      "notes": "",
+      "gender": "men",
+      "distance_km": 19.53,
+      "elevation_gain_m": 188,
+      "elevation_loss_m": 88,
+      "min_ele_m": 6,
+      "max_ele_m": 111,
+      "bbox": {
+        "min_lat": 41.35987,
+        "max_lat": 41.41971,
+        "min_lon": 2.14575,
+        "max_lon": 2.21932
+      },
+      "points": 76
+    },
+    {
+      "id": "tdf-2028-stage-02",
+      "name": "Tour de France 2028 — Stage 2",
+      "type": "grand-tour",
+      "country": "FR",
+      "event": "Tour de France 2028",
+      "year": 2028,
+      "stage": 2,
+      "gpx_path": "routes/grand-tour/tdf-2028-stage-02.gpx",
+      "source_url": "https://cdn.cyclingstage.com/images/tour-de-france/2026/stage-2-route.gpx",
+      "notes": "",
+      "gender": "men",
+      "distance_km": 177.88,
+      "elevation_gain_m": 2310,
+      "elevation_loss_m": 2211,
+      "min_ele_m": 1,
+      "max_ele_m": 434,
+      "bbox": {
+        "min_lat": 41.1268,
+        "max_lat": 41.43112,
+        "min_lon": 1.2927,
+        "max_lon": 2.17313
+      },
+      "points": 1258
+    },
+    {
+      "id": "tdf-2028-stage-03",
+      "name": "Tour de France 2028 — Stage 3",
+      "type": "grand-tour",
+      "country": "FR",
+      "event": "Tour de France 2028",
+      "year": 2028,
+      "stage": 3,
+      "gpx_path": "routes/grand-tour/tdf-2028-stage-03.gpx",
+      "source_url": "https://cdn.cyclingstage.com/images/tour-de-france/2026/stage-3-route.gpx",
+      "notes": "",
+      "gender": "men",
+      "distance_km": 186.3,
+      "elevation_gain_m": 3712,
+      "elevation_loss_m": 2066,
+      "min_ele_m": 136,
+      "max_ele_m": 1799,
+      "bbox": {
+        "min_lat": 41.60355,
+        "max_lat": 42.58713,
+        "min_lon": 1.89918,
+        "max_lon": 2.29057
+      },
+      "points": 1267
+    },
+    {
+      "id": "tdf-2028-stage-04",
+      "name": "Tour de France 2028 — Stage 4",
+      "type": "grand-tour",
+      "country": "FR",
+      "event": "Tour de France 2028",
+      "year": 2028,
+      "stage": 4,
+      "gpx_path": "routes/grand-tour/tdf-2028-stage-04.gpx",
+      "source_url": "https://cdn.cyclingstage.com/images/tour-de-france/2026/stage-4-route.gpx",
+      "notes": "",
+      "gender": "men",
+      "distance_km": 183.93,
+      "elevation_gain_m": 3276,
+      "elevation_loss_m": 2984,
+      "min_ele_m": 104,
+      "max_ele_m": 1453,
+      "bbox": {
+        "min_lat": 42.71969,
+        "max_lat": 43.20656,
+        "min_lon": 1.38353,
+        "max_lon": 2.3349
+      },
+      "points": 1296
     },
     {
       "id": "tour-de-france-femmes-2026-stage-01",
